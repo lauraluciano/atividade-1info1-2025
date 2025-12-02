@@ -1,9 +1,8 @@
-
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DO GRUPO:
   // Laura Luciano Werner
-  
+
   /* PROBLEMA 1: Programe as seguintes funções:
 
 f(x) = 2x^2 - 3x + 8
@@ -21,35 +20,36 @@ OBSERVAÇÃO: caso não esteja entendendo a descrição das funções acima (sob
 dê uma olhada no arquivo "atividade_programacao-1info1.pdf" para maior clareza.
 */
 
-// Função
+  // Função
 
-function f(x) {
-  let y = 2*Math.pow(x, 2) - 3*x + 8;
-  return y
-}
-
-function g(z) {
-  let resultadoZ = 0;
-  if(z >= 1){
-    resultadoZ = 3*z - 8;
-  }
-  else if(z < 1){
-    resultadoZ = -2*Math.pow(z, 2) + 8*x;
+  function f(x) {
+    let y = 2 * x ** 2 - 3 * x + 8;
+    return y
   }
 
-  return resultadoZ
-  
-}
 
-// Aplicação
+  function g(z) {
+    let resultadoZ = 0;
+    if (z >= 1) {
+      resultadoZ = 3 * z - 8;
+    }
+    else if (z < 1) {
+      resultadoZ = -2 * z ** 2 + 8 * x;
+    }
 
-const aplicaX = f(-3)
-const aplicaZ = g(5)
+    return resultadoZ
+
+  }
+
+  // Aplicação
+
+  const aplicaX = f(-3)
+  const aplicaZ = g(5)
 
 
-// Mostra resultado
+  // Mostra resultado
 
-alert(`O resultado da função F é ${aplicaX}`);
-alert(`O resultado da função G é ${aplicaZ}`);
-  
+  alert(`O resultado da função F é ${aplicaX}`);
+  alert(`O resultado da função G é ${aplicaZ}`);
+
 </script>
